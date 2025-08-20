@@ -1,0 +1,7 @@
+server:
+  port: 8081
+
+vk:
+  base-url: "https://api.vk.com/method"
+  api:
+    version: "5.199"
